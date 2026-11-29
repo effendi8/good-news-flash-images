@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-11-29T19:00:19.515Z",
+  "written": "2026-11-29T19:01:31.325Z",
   "audit": {
     "live": {
       "total": 0,
@@ -29,30 +29,6 @@
     }
   },
   "pullRequests": [
-    {
-      "number": 57,
-      "title": "Bump fast-uri from 3.1.8 to 3.1.9",
-      "automatic": true,
-      "base": "main",
-      "head": "dependabot/npm_and_yarn/fast-uri-3.1.9",
-      "createdAt": "2026-10-30T12:28:45.000Z"
-    },
-    {
-      "number": 58,
-      "title": "Bump body-parser from 2.3.0 to 2.4.0",
-      "automatic": true,
-      "base": "main",
-      "head": "dependabot/npm_and_yarn/body-parser-2.4.0",
-      "createdAt": "2026-10-31T06:17:08.000Z"
-    },
-    {
-      "number": 63,
-      "title": "Bump @hono/node-server from 2.1.5 to 2.1.8",
-      "automatic": true,
-      "base": "main",
-      "head": "dependabot/npm_and_yarn/hono/node-server-2.1.8",
-      "createdAt": "2026-11-13T01:10:35.000Z"
-    },
     {
       "number": 64,
       "title": "Bump hono from 4.13.13 to 4.13.18",
