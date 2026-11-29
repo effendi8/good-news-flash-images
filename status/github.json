@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-11-29T19:01:31.325Z",
+  "written": "2026-11-29T21:09:10.664Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,16 +28,7 @@
       "serious": 1
     }
   },
-  "pullRequests": [
-    {
-      "number": 64,
-      "title": "Bump hono from 4.13.13 to 4.13.18",
-      "automatic": true,
-      "base": "main",
-      "head": "dependabot/npm_and_yarn/hono-4.13.18",
-      "createdAt": "2026-11-13T15:25:09.000Z"
-    }
-  ],
+  "pullRequests": [],
   "unreleased": {
     "commits": 0,
     "oldestAt": null,
@@ -45,12 +36,12 @@
     "codeOldestAt": null
   },
   "lastDeploy": {
-    "ok": false,
+    "ok": true,
     "at": "2026-11-29T18:59:52.000Z",
     "title": "More stories from Europe and Switzerland, a Health tab that tells the…"
   },
   "preflight": {
     "ok": true,
-    "at": "2026-11-29T18:30:59.000Z"
+    "at": "2026-11-29T19:01:20.000Z"
   }
 }
