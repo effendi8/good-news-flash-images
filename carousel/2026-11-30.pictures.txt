@@ -1,0 +1,29 @@
+{
+  "monday": "2026-11-30",
+  "slides": [
+    {
+      "n": 1,
+      "kind": "shelf",
+      "shelfId": "laboratory-1",
+      "landing": "https://commons.wikimedia.org/wiki/File:Pipetting_(2).jpg"
+    },
+    {
+      "n": 2,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:BepiColombo_spacecraft_model.png"
+    },
+    {
+      "n": 3,
+      "kind": "number"
+    },
+    {
+      "n": 4,
+      "kind": "number"
+    },
+    {
+      "n": 5,
+      "kind": "number"
+    }
+  ]
+}
