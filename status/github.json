@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "written": "2026-11-29T18:29:52.291Z",
+  "audit": {
+    "live": {
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "moderate": 0,
+      "low": 0
+    },
+    "tools": {
+      "total": 15,
+      "critical": 0,
+      "high": 2,
+      "moderate": 10,
+      "low": 3
+    },
+    "toolsWithUpdate": {
+      "total": 12,
+      "critical": 0,
+      "high": 1,
+      "moderate": 8,
+      "low": 3
+    },
+    "next": {
+      "total": 3,
+      "serious": 1
+    }
+  },
+  "pullRequests": [
+    {
+      "number": 57,
+      "title": "Bump fast-uri from 3.1.8 to 3.1.9",
+      "automatic": true,
+      "base": "main",
+      "head": "dependabot/npm_and_yarn/fast-uri-3.1.9",
+      "createdAt": "2026-10-30T12:28:45.000Z"
+    },
+    {
+      "number": 58,
+      "title": "Bump body-parser from 2.3.0 to 2.4.0",
+      "automatic": true,
+      "base": "main",
+      "head": "dependabot/npm_and_yarn/body-parser-2.4.0",
+      "createdAt": "2026-10-31T06:17:08.000Z"
+    },
+    {
+      "number": 63,
+      "title": "Bump @hono/node-server from 2.1.5 to 2.1.8",
+      "automatic": true,
+      "base": "main",
+      "head": "dependabot/npm_and_yarn/hono/node-server-2.1.8",
+      "createdAt": "2026-11-13T01:10:35.000Z"
+    },
+    {
+      "number": 64,
+      "title": "Bump hono from 4.13.13 to 4.13.18",
+      "automatic": true,
+      "base": "main",
+      "head": "dependabot/npm_and_yarn/hono-4.13.18",
+      "createdAt": "2026-11-13T15:25:09.000Z"
+    },
+    {
+      "number": 65,
+      "title": "More stories from Europe and Switzerland, a Health tab that tells the truth, the model panel and the Reddit repair",
+      "automatic": false,
+      "base": "main",
+      "head": "next",
+      "createdAt": "2026-11-29T12:45:17.000Z"
+    }
+  ],
+  "unreleased": {
+    "commits": 24,
+    "oldestAt": "2026-11-21T15:58:14.000Z",
+    "codeCommits": 16,
+    "codeOldestAt": "2026-11-29T12:02:11.000Z"
+  },
+  "lastDeploy": {
+    "ok": true,
+    "at": "2026-11-11T07:20:15.000Z",
+    "title": "Stop one website from killing the morning (#62)"
+  },
+  "preflight": {
+    "ok": true,
+    "at": "2026-11-29T17:35:32.000Z"
+  }
+}
