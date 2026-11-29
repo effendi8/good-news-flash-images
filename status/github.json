@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-11-29T18:31:07.722Z",
+  "written": "2026-11-29T19:00:03.223Z",
   "audit": {
     "live": {
       "total": 0,
@@ -10,18 +10,18 @@
       "low": 0
     },
     "tools": {
-      "total": 15,
-      "critical": 0,
-      "high": 2,
-      "moderate": 10,
-      "low": 3
-    },
-    "toolsWithUpdate": {
-      "total": 12,
+      "total": 3,
       "critical": 0,
       "high": 1,
-      "moderate": 8,
-      "low": 3
+      "moderate": 2,
+      "low": 0
+    },
+    "toolsWithUpdate": {
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "moderate": 0,
+      "low": 0
     },
     "next": {
       "total": 3,
@@ -60,21 +60,13 @@
       "base": "main",
       "head": "dependabot/npm_and_yarn/hono-4.13.18",
       "createdAt": "2026-11-13T15:25:09.000Z"
-    },
-    {
-      "number": 65,
-      "title": "More stories from Europe and Switzerland, a Health tab that tells the truth, the model panel and the Reddit repair",
-      "automatic": false,
-      "base": "main",
-      "head": "next",
-      "createdAt": "2026-11-29T12:45:17.000Z"
     }
   ],
   "unreleased": {
-    "commits": 25,
-    "oldestAt": "2026-11-21T15:58:14.000Z",
-    "codeCommits": 16,
-    "codeOldestAt": "2026-11-29T12:02:11.000Z"
+    "commits": 0,
+    "oldestAt": null,
+    "codeCommits": 0,
+    "codeOldestAt": null
   },
   "lastDeploy": {
     "ok": true,
@@ -83,6 +75,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-11-29T18:29:42.000Z"
+    "at": "2026-11-29T18:30:59.000Z"
   }
 }
