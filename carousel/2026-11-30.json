@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "monday": "2026-11-30",
+  "title": "What actually went right last week",
+  "zoomOut": "𝐙𝐨𝐨𝐦 𝐨𝐮𝐭: At its peak in 2004, AIDS killed 2.1 million people a year. In 2024 it killed 630,000 - a fall of 70%. (UNAIDS)",
+  "quote": {
+    "text": "Never be limited by other people's limited imaginations.",
+    "by": "Mae Jemison"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "category": "health",
+      "summary": "Mayo Clinic patients with stiff person syndrome, who once needed family help to walk, returned to work and exercise after a single round of CAR-T cell therapy.",
+      "headline": "CAR-T therapy lets stiff person syndrome patients return to work",
+      "proves": "Doctors could next test the same CAR-T approach, already used against blood cancers, on other autoimmune neurologic diseases with few treatment options.",
+      "outlet": "Optimist Daily",
+      "url": "https://www.optimistdaily.com/2026/11/car-t-therapy-helps-stiff-person-syndrome-patients-walk-and-work-again/",
+      "numbers": [],
+      "picture": {
+        "subject": "CAR-T cell therapy",
+        "concept": "laboratory",
+        "query": "Mayo Clinic patients with stiff person syndrome"
+      }
+    },
+    {
+      "n": 2,
+      "category": "science",
+      "summary": "ESA's BepiColombo probe entered Mercury's orbit after an eight-year, ten-billion-kilometer journey from Earth.",
+      "headline": "BepiColombo probe reaches Mercury after eight year journey",
+      "proves": "ESA plans to bring BepiColombo within 674 kilometers of Mercury to map its core and magnetic field.",
+      "outlet": "Tagesschau",
+      "url": "https://www.tagesschau.de/wissen/weltraum/merkur-sonde-esa-100.html",
+      "numbers": [
+        "674"
+      ],
+      "picture": {
+        "subject": "BepiColombo",
+        "concept": "",
+        "query": "ESA's BepiColombo probe entered Mercury's orbit after an"
+      }
+    },
+    {
+      "n": 3,
+      "category": "health",
+      "summary": "Zambia and Uganda received the first shipments of generic lenacapavir, an HIV-prevention shot now priced at $40 a year instead of $28,000, with 189,000 people already dosed.",
+      "headline": "HIV prevention shot lenacapavir priced at 40 dollars yearly",
+      "proves": "The Global Fund plans to extend the same $40 injection to three million people worldwide by the end of 2028.",
+      "outlet": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmly7jve72r2o?at_medium=RSS&at_campaign=rss",
+      "numbers": [
+        "$40",
+        "$28,000",
+        "189,000"
+      ],
+      "picture": {
+        "subject": "Lenacapavir",
+        "concept": "",
+        "query": "Zambia and Uganda received the first shipments of"
+      }
+    },
+    {
+      "n": 4,
+      "category": "science",
+      "summary": "A firefly species not recorded since 1983 has been rediscovered in Delaware and Virginia after Delaware State University scientist Christopher Heckscher recognised its quick string of amber flashes in a meadow.",
+      "headline": "Firefly species unseen since 1983 rediscovered in Delaware",
+      "proves": "A species missing from the record for over four decades can still be found by someone who knows its exact signal.",
+      "outlet": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/science/wildlife/rediscovered-firefly-last-seen-in-1983-reappears-in-delaware-and-virginia-reigniting-hope-for-lost-species/articleshow/136054960.cms",
+      "numbers": [],
+      "picture": {
+        "subject": "",
+        "concept": "",
+        "query": "A firefly species not recorded since 1983 has"
+      }
+    },
+    {
+      "n": 5,
+      "category": "health",
+      "summary": "New Hampshire's Molly Falco has now lived a full year with a genetically modified pig kidney, longer than anyone before her, with doctors reporting no plans to remove it.",
+      "headline": "Woman lives one year with genetically modified pig kidney",
+      "proves": "A formal 33-patient trial of pig kidneys opens in January across ten US medical centers, the next test of whether the organ shortage can be eased this way.",
+      "outlet": "The New York Times",
+      "url": "https://www.nytimes.com/2026/11/22/well/pig-kidney-transplant-milestone.html",
+      "numbers": [
+        "33"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "",
+        "query": "New Hampshire's Molly Falco has now lived a"
+      }
+    }
+  ],
+  "shelfExclude": [],
+  "builtAt": "2026-11-29T18:28:20.668Z",
+  "askedAt": "2026-11-29T18:28:18.447Z"
+}
