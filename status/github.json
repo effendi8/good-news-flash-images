@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-11-29T19:00:03.223Z",
+  "written": "2026-11-29T19:00:19.515Z",
   "audit": {
     "live": {
       "total": 0,
@@ -69,9 +69,9 @@
     "codeOldestAt": null
   },
   "lastDeploy": {
-    "ok": true,
-    "at": "2026-11-11T07:20:15.000Z",
-    "title": "Stop one website from killing the morning (#62)"
+    "ok": false,
+    "at": "2026-11-29T18:59:52.000Z",
+    "title": "More stories from Europe and Switzerland, a Health tab that tells the…"
   },
   "preflight": {
     "ok": true,
