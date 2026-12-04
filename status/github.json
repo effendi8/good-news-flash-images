@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-03T02:01:33.592Z",
+  "written": "2026-12-04T04:07:45.492Z",
   "audit": {
     "live": {
       "total": 0,
@@ -10,22 +10,22 @@
       "low": 0
     },
     "tools": {
-      "total": 5,
+      "total": 6,
       "critical": 1,
-      "high": 1,
+      "high": 2,
       "moderate": 3,
       "low": 0
     },
     "toolsWithUpdate": {
-      "total": 1,
+      "total": 2,
       "critical": 1,
-      "high": 0,
+      "high": 1,
       "moderate": 0,
       "low": 0
     },
     "next": {
-      "total": 5,
-      "serious": 2
+      "total": 6,
+      "serious": 3
     }
   },
   "pullRequests": [],
