@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-05T19:30:59.611Z",
+  "written": "2026-12-05T19:32:26.445Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,12 +28,21 @@
       "serious": 1
     }
   },
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 67,
+      "title": "The reserve stories come back, and the repeat check catches the story that ran twice",
+      "automatic": false,
+      "base": "main",
+      "head": "next",
+      "createdAt": "2026-12-05T19:32:16.000Z"
+    }
+  ],
   "unreleased": {
-    "commits": 0,
-    "oldestAt": null,
-    "codeCommits": 0,
-    "codeOldestAt": null
+    "commits": 1,
+    "oldestAt": "2026-12-05T19:25:03.000Z",
+    "codeCommits": 1,
+    "codeOldestAt": "2026-12-05T19:25:03.000Z"
   },
   "lastDeploy": {
     "ok": true,
