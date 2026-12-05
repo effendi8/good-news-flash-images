@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-05T21:12:55.007Z",
+  "written": "2026-12-05T21:13:45.706Z",
   "audit": {
     "live": {
       "total": 0,
@@ -37,8 +37,8 @@
   },
   "lastDeploy": {
     "ok": true,
-    "at": "2026-12-05T19:33:00.000Z",
-    "title": "The reserve stories come back, and the repeat check catches the story…"
+    "at": "2026-12-05T21:12:44.000Z",
+    "title": "Reddit stories are cleared from our records after one morning (#68)"
   },
   "preflight": {
     "ok": true,
