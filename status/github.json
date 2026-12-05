@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-05T19:33:12.103Z",
+  "written": "2026-12-05T19:33:59.488Z",
   "audit": {
     "live": {
       "total": 0,
@@ -37,8 +37,8 @@
   },
   "lastDeploy": {
     "ok": true,
-    "at": "2026-12-05T19:29:54.000Z",
-    "title": "Admin page: Replace gives you the story you picked, and every red Hea…"
+    "at": "2026-12-05T19:33:00.000Z",
+    "title": "The reserve stories come back, and the repeat check catches the story…"
   },
   "preflight": {
     "ok": true,
