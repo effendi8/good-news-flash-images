@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-05T19:30:06.710Z",
+  "written": "2026-12-05T19:30:59.611Z",
   "audit": {
     "live": {
       "total": 0,
@@ -37,8 +37,8 @@
   },
   "lastDeploy": {
     "ok": true,
-    "at": "2026-11-29T18:59:52.000Z",
-    "title": "More stories from Europe and Switzerland, a Health tab that tells the…"
+    "at": "2026-12-05T19:29:54.000Z",
+    "title": "Admin page: Replace gives you the story you picked, and every red Hea…"
   },
   "preflight": {
     "ok": true,
