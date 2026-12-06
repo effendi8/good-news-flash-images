@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-06T10:52:15.155Z",
+  "written": "2026-12-06T10:53:01.248Z",
   "audit": {
     "live": {
       "total": 0,
@@ -37,8 +37,8 @@
   },
   "lastDeploy": {
     "ok": true,
-    "at": "2026-12-06T10:19:11.000Z",
-    "title": "Reddit is retired as a source (#69)"
+    "at": "2026-12-06T10:52:02.000Z",
+    "title": "A silent trial of Mastodon as an automatic source of good news (#70)"
   },
   "preflight": {
     "ok": true,
