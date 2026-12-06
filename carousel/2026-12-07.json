@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "monday": "2026-12-07",
+  "title": "What actually went right last week",
+  "zoomOut": "𝐙𝐨𝐨𝐦 𝐨𝐮𝐭: Since the Mine Ban Treaty of 1997, 94 countries have destroyed their entire stockpile of antipersonnel mines - more than 55 million of them. (Landmine Monitor)",
+  "quote": {
+    "text": "You never change things by fighting the existing reality. To change something, build a new model that makes the existing model obsolete.",
+    "by": "Buckminster Fuller"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "category": "climate_energy",
+      "summary": "Nine Croatian Turopolje pigs in Zollikon's forest root out invasive Henry's honeysuckle, and the plot they grazed three years ago is almost free of it.",
+      "headline": "Turopolje pigs root out invasive honeysuckle in Swiss forest",
+      "proves": "Zurich canton now backs the project, and the pigs are planned to graze specific areas there until 2028.",
+      "outlet": "SRF",
+      "url": "https://www.srf.ch/news/schweiz/artenvielfalt-schweine-befreien-den-wald-von-neophyten",
+      "numbers": [],
+      "picture": {
+        "subject": "Turopolje pig",
+        "concept": "trees",
+        "query": "Nine Croatian Turopolje pigs in Zollikon's forest root"
+      }
+    },
+    {
+      "n": 2,
+      "category": "community",
+      "summary": "Hospital clown Dr. Giga plays with nine-year-old Hannah at Zurich's Kinderspital, where five clowns visit wards and join children at anaesthesia so the child decides what happens.",
+      "headline": "Hospital clowns help children at Zurich Kinderspital",
+      "proves": "A 2023 meta-analysis of 18 randomised trials found less anxiety with clown support in 14 of them, covering 912 children.",
+      "outlet": "SRF",
+      "url": "https://www.srf.ch/news/gesellschaft/besuch-am-kinder-krankenbett-spitalclowns-sorgen-fuer-mehr-als-nur-lacher",
+      "numbers": [
+        "18",
+        "14",
+        "912"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "",
+        "query": "Hospital clown Dr"
+      }
+    },
+    {
+      "n": 3,
+      "category": "community",
+      "summary": "Mark Roberts and Matt Brady rallied about 12 headers, 14 chaser bins and 30 trucks to harvest critically burned farmer Phil Down's crop in hours, not weeks.",
+      "headline": "Neighbours harvest burned farmer's crop in hours",
+      "proves": "A community can finish a harvest that normally takes weeks in a matter of hours when neighbours bring their machines.",
+      "outlet": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-04/mallee-community-holds-working-bee-for-critically-burned-farmer/107447626",
+      "numbers": [
+        "12",
+        "14",
+        "30"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "volunteers",
+        "query": "Mark Roberts and Matt Brady rallied about 12"
+      }
+    },
+    {
+      "n": 4,
+      "category": "culture",
+      "summary": "Elders Walter Peter, 78, and Franklin Lee Patterson, 70, are recording their stories as holograms in Mayo, Yukon, where only 12 people still speak Northern Tutchone.",
+      "headline": "Elders record stories as holograms to preserve Northern Tutchone",
+      "proves": "A First Nation and a university can pair up to keep a language alive when its last 12 speakers are all elders.",
+      "outlet": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
+      "numbers": [
+        "78",
+        "70",
+        "12"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "reading",
+        "query": "Elders Walter Peter"
+      }
+    },
+    {
+      "n": 5,
+      "category": "innovation",
+      "summary": "Basel inventor Lukas Schupbach built an automatic dispenser that releases insecticide into storm drains weekly all season, nearly eliminating tiger mosquito larvae in 60 test drains across Basel and Allschwil.",
+      "headline": "Automatic dispenser reduces tiger mosquito larvae in Basel drains",
+      "proves": "Schupbach aims to sell 30,000 dispensers to Swiss municipalities in 2027, before export production ramps up in 2028 to meet inquiries from France and Italy.",
+      "outlet": "SRF",
+      "url": "https://www.srf.ch/news/schweiz/tigermuecken-bekaempfung-neuer-insektizid-automat-erspart-gemeinden-viel-arbeit",
+      "numbers": [
+        "60",
+        "30,000"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "",
+        "query": "Basel inventor Lukas Schupbach built an automatic dispenser"
+      }
+    }
+  ],
+  "shelfExclude": [],
+  "builtAt": "2026-12-06T18:28:42.423Z",
+  "askedAt": "2026-12-06T18:28:40.146Z"
+}
