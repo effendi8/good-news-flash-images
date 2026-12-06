@@ -1,0 +1,31 @@
+{
+  "monday": "2026-12-07",
+  "slides": [
+    {
+      "n": 1,
+      "kind": "shelf",
+      "shelfId": "trees-3",
+      "landing": "https://commons.wikimedia.org/wiki/File:Young_beech_in_spruce_forest.jpg"
+    },
+    {
+      "n": 2,
+      "kind": "number"
+    },
+    {
+      "n": 3,
+      "kind": "shelf",
+      "shelfId": "volunteers-4",
+      "landing": "https://commons.wikimedia.org/wiki/File:20231104_hands_planting_tree_(53498461279).jpg"
+    },
+    {
+      "n": 4,
+      "kind": "shelf",
+      "shelfId": "reading-3",
+      "landing": "https://commons.wikimedia.org/wiki/File:Rijks_Museum_Library.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "number"
+    }
+  ]
+}
