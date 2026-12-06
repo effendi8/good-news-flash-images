@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-06T09:40:34.213Z",
+  "written": "2026-12-06T10:19:24.544Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,21 +28,12 @@
       "serious": 1
     }
   },
-  "pullRequests": [
-    {
-      "number": 69,
-      "title": "Reddit is retired as a source",
-      "automatic": false,
-      "base": "main",
-      "head": "next",
-      "createdAt": "2026-12-06T09:40:23.000Z"
-    }
-  ],
+  "pullRequests": [],
   "unreleased": {
-    "commits": 4,
-    "oldestAt": "2026-12-05T21:14:15.000Z",
-    "codeCommits": 1,
-    "codeOldestAt": "2026-12-06T09:40:20.000Z"
+    "commits": 0,
+    "oldestAt": null,
+    "codeCommits": 0,
+    "codeOldestAt": null
   },
   "lastDeploy": {
     "ok": true,
@@ -51,6 +42,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-06T09:24:24.000Z"
+    "at": "2026-12-06T09:40:26.000Z"
   }
 }
