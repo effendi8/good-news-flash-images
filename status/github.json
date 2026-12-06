@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-06T10:37:42.173Z",
+  "written": "2026-12-06T10:52:15.155Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,21 +28,12 @@
       "serious": 1
     }
   },
-  "pullRequests": [
-    {
-      "number": 70,
-      "title": "A silent trial of Mastodon as an automatic source of good news",
-      "automatic": false,
-      "base": "main",
-      "head": "next",
-      "createdAt": "2026-12-06T10:37:33.000Z"
-    }
-  ],
+  "pullRequests": [],
   "unreleased": {
-    "commits": 3,
-    "oldestAt": "2026-12-06T10:24:41.000Z",
-    "codeCommits": 1,
-    "codeOldestAt": "2026-12-06T10:37:29.000Z"
+    "commits": 0,
+    "oldestAt": null,
+    "codeCommits": 0,
+    "codeOldestAt": null
   },
   "lastDeploy": {
     "ok": true,
@@ -51,6 +42,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-06T10:33:03.000Z"
+    "at": "2026-12-06T10:37:35.000Z"
   }
 }
