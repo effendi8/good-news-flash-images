@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-11T21:00:47.350Z",
+  "written": "2026-12-11T21:02:04.155Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,21 +28,12 @@
       "serious": 1
     }
   },
-  "pullRequests": [
-    {
-      "number": 71,
-      "title": "AI models kept current by itself (Haiku included), and no more empty slots",
-      "automatic": false,
-      "base": "main",
-      "head": "next",
-      "createdAt": "2026-12-11T07:28:33.000Z"
-    }
-  ],
+  "pullRequests": [],
   "unreleased": {
-    "commits": 3,
-    "oldestAt": "2026-12-11T07:10:03.000Z",
-    "codeCommits": 2,
-    "codeOldestAt": "2026-12-11T07:28:17.000Z"
+    "commits": 0,
+    "oldestAt": null,
+    "codeCommits": 0,
+    "codeOldestAt": null
   },
   "lastDeploy": {
     "ok": true,
@@ -51,6 +42,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-11T07:28:37.000Z"
+    "at": "2026-12-11T21:00:37.000Z"
   }
 }
