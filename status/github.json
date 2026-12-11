@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-11T07:10:22.406Z",
+  "written": "2026-12-11T07:28:40.829Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,12 +28,21 @@
       "serious": 1
     }
   },
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 71,
+      "title": "The admin page keeps the AI models current by itself, Haiku included",
+      "automatic": false,
+      "base": "main",
+      "head": "next",
+      "createdAt": "2026-12-11T07:28:33.000Z"
+    }
+  ],
   "unreleased": {
-    "commits": 1,
+    "commits": 2,
     "oldestAt": "2026-12-11T07:10:03.000Z",
-    "codeCommits": 0,
-    "codeOldestAt": null
+    "codeCommits": 1,
+    "codeOldestAt": "2026-12-11T07:28:17.000Z"
   },
   "lastDeploy": {
     "ok": true,
@@ -42,6 +51,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-06T10:52:51.000Z"
+    "at": "2026-12-11T07:10:07.000Z"
   }
 }
