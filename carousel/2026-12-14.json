@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "monday": "2026-12-14",
+  "title": "What actually went right last week",
+  "zoomOut": "𝐙𝐨𝐨𝐦 𝐨𝐮𝐭: In 1990, astronomers had not confirmed a single planet around another star. They have now confirmed more than 6,300. (NASA)",
+  "quote": {
+    "text": "Hope lies in dreams, in imagination, and in the courage of those who dare to make dreams into reality.",
+    "by": "Jonas Salk"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "category": "culture",
+      "summary": "Harrison Johnson, 13, of North Carolina raised $110,000 for a Pearl Harbor virtual reality experience that launched at the memorial visitor center in Honolulu and now has a free web version.",
+      "headline": "Harrison Johnson raised $110,000 for a Pearl Harbor VR experience",
+      "proves": "A middle schooler can fund and ship a museum-grade experience, and Harrison is now contacting 21 schools to bring it to classrooms.",
+      "outlet": "Nice News",
+      "url": "https://nicenews.com/humanity/harrison-johnson-pearl-harbor-virtual-reality-experience/",
+      "numbers": [
+        "13",
+        "$110,000",
+        "21"
+      ],
+      "picture": {
+        "subject": "Pearl Harbor",
+        "concept": "",
+        "query": "Harrison Johnson"
+      }
+    },
+    {
+      "n": 2,
+      "category": "climate_energy",
+      "summary": "Los Angeles opened the world's largest wildlife bridge over Highway 101, where 300,000 vehicles pass daily, and a coyote crossed it weeks before the ceremony.",
+      "headline": "Los Angeles opened the world's largest wildlife bridge over Highway 101, where 300,000…",
+      "proves": "A freeway that has boxed in Santa Monica Mountains pumas for decades can be bridged, with researchers now tracking crossings by camera and tracking collars.",
+      "outlet": "SRF",
+      "url": "https://www.srf.ch/news/international/hilfe-fuer-gefaehrdete-pumas-los-angeles-eroeffnet-die-groesste-wildtierbruecke-der-welt",
+      "numbers": [
+        "101",
+        "300,000"
+      ],
+      "picture": {
+        "subject": "Wildlife crossing",
+        "concept": "",
+        "query": "Los Angeles opened the world's largest wildlife bridge"
+      }
+    },
+    {
+      "n": 3,
+      "category": "science",
+      "summary": "NASA's Roman telescope released its first images, including the Carina Nebula's cliffs, and program scientist Dominic Benford said he got teary seeing them.",
+      "headline": "NASA's Roman telescope released its first images",
+      "proves": "Science observations begin in January, including a hunt for planets outside our Solar System.",
+      "outlet": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03928-w",
+      "numbers": [],
+      "picture": {
+        "subject": "Nancy Grace Roman Space Telescope",
+        "concept": "",
+        "query": "NASA's Roman telescope released its first images"
+      }
+    },
+    {
+      "n": 4,
+      "category": "science",
+      "summary": "Researchers in Italy's Gaiola Underwater Park spotted a long-snouted seahorse in the Gulf of Naples, where the species had been absent for years, after seagrass replanting began.",
+      "headline": "Long-snouted seahorse spotted in Gulf of Naples after years absent",
+      "proves": "Citizens across Italy mailed in washed-up seagrass seeds, producing over 1,000 seeds and more than 1,000 seedlings planted on the seafloor.",
+      "outlet": "Reasons to be Cheerful",
+      "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+      "numbers": [
+        "1,000"
+      ],
+      "picture": {
+        "subject": "Long-snouted seahorse",
+        "concept": "",
+        "query": "Researchers in Italy's Gaiola Underwater Park spotted a"
+      }
+    },
+    {
+      "n": 5,
+      "category": "health",
+      "summary": "Brian Bwoga, whose 22-month-old son Zaza died choking on a grape, helped keep more than 30 LifeVac anti-choking devices in Perth's Joondalup public venues after councillors declined to debate removing them.",
+      "headline": "Brian Bwoga helped keep anti-choking devices in Perth venues",
+      "proves": "A bereaved parent can keep safety equipment in place for strangers' children by speaking at a council meeting.",
+      "outlet": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-09/anti-choking-devices-installed-after-death-of-toddler-to-remain/107474236",
+      "numbers": [
+        "22",
+        "30"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "",
+        "query": "Brian Bwoga"
+      }
+    }
+  ],
+  "shelfExclude": [],
+  "builtAt": "2026-12-13T18:28:18.694Z",
+  "askedAt": "2026-12-13T18:28:17.178Z"
+}
