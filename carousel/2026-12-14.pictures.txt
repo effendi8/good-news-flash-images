@@ -1,0 +1,33 @@
+{
+  "monday": "2026-12-14",
+  "slides": [
+    {
+      "n": 1,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Pearl_Harbor_on_1_June_1986_(6422248).jpg"
+    },
+    {
+      "n": 2,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:Kolu_%C3%B6kodukt_Tartu_maanteel_2021._aasta_septembris.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:ROMANNewModelV8RomanStill00049.png"
+    },
+    {
+      "n": 4,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:SeahorseHippocampus.jpg"
+    },
+    {
+      "n": 5,
+      "kind": "number"
+    }
+  ]
+}
