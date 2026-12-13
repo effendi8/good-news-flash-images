@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-13T17:28:22.470Z",
+  "written": "2026-12-13T19:11:42.834Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,12 +28,21 @@
       "serious": 1
     }
   },
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 72,
+      "title": "The false Sunday alarm stopped, and four small safety fixes from the outside audit",
+      "automatic": false,
+      "base": "main",
+      "head": "next",
+      "createdAt": "2026-12-13T19:11:29.000Z"
+    }
+  ],
   "unreleased": {
-    "commits": 0,
-    "oldestAt": null,
-    "codeCommits": 0,
-    "codeOldestAt": null
+    "commits": 1,
+    "oldestAt": "2026-12-13T19:11:02.000Z",
+    "codeCommits": 1,
+    "codeOldestAt": "2026-12-13T19:11:02.000Z"
   },
   "lastDeploy": {
     "ok": true,
