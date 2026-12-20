@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-20T12:07:53.690Z",
+  "written": "2026-12-20T12:08:52.198Z",
   "audit": {
     "live": {
       "total": 0,
@@ -30,8 +30,8 @@
   },
   "pullRequests": [],
   "unreleased": {
-    "commits": 0,
-    "oldestAt": null,
+    "commits": 1,
+    "oldestAt": "2026-12-20T12:08:20.000Z",
     "codeCommits": 0,
     "codeOldestAt": null
   },
