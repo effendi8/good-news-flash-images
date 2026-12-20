@@ -1,0 +1,5 @@
+{
+  "monday": "2026-12-21",
+  "askedAt": "2026-12-20T18:28:30.200Z",
+  "sha": "72abdc2bfcae04e7005eb44af7f2a9a5ebe7b4b4"
+}
