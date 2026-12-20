@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-20T11:56:53.523Z",
+  "written": "2026-12-20T12:00:50.362Z",
   "audit": {
     "live": {
       "total": 0,
@@ -31,7 +31,7 @@
   "pullRequests": [
     {
       "number": 73,
-      "title": "Mastodon #goodnews becomes a source",
+      "title": "Mastodon #goodnews becomes a source, and party politics goes to the lowest priority",
       "automatic": false,
       "base": "main",
       "head": "next",
@@ -39,9 +39,9 @@
     }
   ],
   "unreleased": {
-    "commits": 3,
+    "commits": 4,
     "oldestAt": "2026-12-20T11:01:00.000Z",
-    "codeCommits": 1,
+    "codeCommits": 2,
     "codeOldestAt": "2026-12-20T11:56:31.000Z"
   },
   "lastDeploy": {
@@ -51,6 +51,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-20T11:53:22.000Z"
+    "at": "2026-12-20T11:56:44.000Z"
   }
 }
