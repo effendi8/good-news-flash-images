@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-20T11:53:41.996Z",
+  "written": "2026-12-20T11:56:53.523Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,12 +28,21 @@
       "serious": 1
     }
   },
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 73,
+      "title": "Mastodon #goodnews becomes a source",
+      "automatic": false,
+      "base": "main",
+      "head": "next",
+      "createdAt": "2026-12-20T11:56:40.000Z"
+    }
+  ],
   "unreleased": {
-    "commits": 2,
+    "commits": 3,
     "oldestAt": "2026-12-20T11:01:00.000Z",
-    "codeCommits": 0,
-    "codeOldestAt": null
+    "codeCommits": 1,
+    "codeOldestAt": "2026-12-20T11:56:31.000Z"
   },
   "lastDeploy": {
     "ok": true,
@@ -42,6 +51,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-20T11:01:04.000Z"
+    "at": "2026-12-20T11:53:22.000Z"
   }
 }
