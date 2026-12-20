@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-20T12:02:37.151Z",
+  "written": "2026-12-20T12:07:16.062Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,21 +28,12 @@
       "serious": 1
     }
   },
-  "pullRequests": [
-    {
-      "number": 73,
-      "title": "Mastodon as a source, politics at the lowest priority, and backup stories that actually come",
-      "automatic": false,
-      "base": "main",
-      "head": "next",
-      "createdAt": "2026-12-20T11:56:40.000Z"
-    }
-  ],
+  "pullRequests": [],
   "unreleased": {
-    "commits": 6,
-    "oldestAt": "2026-12-20T11:01:00.000Z",
-    "codeCommits": 3,
-    "codeOldestAt": "2026-12-20T11:56:31.000Z"
+    "commits": 0,
+    "oldestAt": null,
+    "codeCommits": 0,
+    "codeOldestAt": null
   },
   "lastDeploy": {
     "ok": true,
@@ -51,6 +42,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-20T12:01:08.000Z"
+    "at": "2026-12-20T12:02:18.000Z"
   }
 }
