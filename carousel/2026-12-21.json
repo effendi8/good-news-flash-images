@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "monday": "2026-12-21",
+  "title": "What actually went right last week",
+  "zoomOut": "𝐙𝐨𝐨𝐦 𝐨𝐮𝐭: In 2015 the world celebrated its millionth electric car on the road, ever. In 2024 alone, 17 million were sold. (International Energy Agency)",
+  "quote": {
+    "text": "Never doubt that a small group of thoughtful, committed citizens can change the world; indeed, it's the only thing that ever has.",
+    "by": "Margaret Mead"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "category": "science",
+      "summary": "Jamaica's recovery program released 33 more rock iguanas into the Hellshire Hills on Nov. 14, taking the total past 1,000 for a species once thought extinct.",
+      "headline": "Jamaica released 33 more rock iguanas into the wild",
+      "proves": "Raising hatchlings at Hope Zoo until they can defend themselves against mongooses has brought a species back from presumed extinction.",
+      "outlet": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+      "numbers": [
+        "33",
+        "14",
+        "1,000"
+      ],
+      "picture": {
+        "subject": "Rock iguana",
+        "concept": "",
+        "query": "Jamaica's recovery program released 33 more rock iguanas"
+      }
+    },
+    {
+      "n": 2,
+      "category": "innovation",
+      "summary": "Switzerland's most complex wildlife bridge, 45 metres wide and built over the A9 near Aigle, reconnects forests for deer, boar and roe deer across a road with 60,000 vehicles a day.",
+      "headline": "Switzerland's most complex wildlife bridge spans the A9",
+      "proves": "Cameras will monitor the bridge's use for the next five years, and local authorities plan to open it in early 2027.",
+      "outlet": "SRF",
+      "url": "https://www.srf.ch/news/dialog/nach-zwei-jahren-bauzeit-wildtierbruecke-ueber-der-autobahn-a9-ist-fertiggestellt",
+      "numbers": [
+        "45",
+        "60,000"
+      ],
+      "picture": {
+        "subject": "Wildlife crossing",
+        "concept": "",
+        "query": "Switzerland's most complex wildlife bridge"
+      }
+    },
+    {
+      "n": 3,
+      "category": "innovation",
+      "summary": "British developer Ben Howdle built After The Beep, a free app where strangers leave each other uplifting voice messages, 184 of them so far, played over 5,380 times.",
+      "headline": "Ben Howdle built a free app for uplifting voice messages",
+      "proves": "A free site with no login can let strangers comfort each other, with the \"This Helped\" button pressed over 800 times.",
+      "outlet": "Good Good Good",
+      "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
+      "numbers": [
+        "184",
+        "5,380",
+        "800"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "volunteers",
+        "query": "British developer Ben Howdle built After The Beep"
+      }
+    },
+    {
+      "n": 4,
+      "category": "community",
+      "summary": "Chris Wallace, who runs Lake Mac Zoo, was driving through the Simpson Desert when a mother dingo howled and approached his vehicle, then led him to her pup, buried in a collapsed den with only its snout, ears and eyes showing.",
+      "headline": "A dingo led Chris Wallace to a buried pup in the desert",
+      "proves": "",
+      "outlet": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+      "numbers": [],
+      "picture": {
+        "subject": "",
+        "concept": "rescue",
+        "query": "Chris Wallace"
+      }
+    },
+    {
+      "n": 5,
+      "category": "community",
+      "summary": "Jude Baker, 14, a cancer survivor from Summerville, Georgia, used his Make-A-Wish to feed and supply more than 300 people experiencing homelessness.",
+      "headline": "Jude Baker used his Make-A-Wish to feed the homeless",
+      "proves": "A teenager's own idea can draw a town in: about 1,400 donors have nearly filled a $65,000 GoFundMe to send his family on a trip.",
+      "outlet": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/teen-make-a-wish-feeds-homeless-gofundme/",
+      "numbers": [
+        "14",
+        "300",
+        "1,400"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "food",
+        "query": "Jude Baker"
+      }
+    }
+  ],
+  "shelfExclude": [],
+  "builtAt": "2026-12-20T18:28:32.393Z",
+  "askedAt": "2026-12-20T18:28:30.200Z"
+}
