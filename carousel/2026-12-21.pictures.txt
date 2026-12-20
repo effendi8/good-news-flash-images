@@ -1,0 +1,31 @@
+{
+  "monday": "2026-12-21",
+  "slides": [
+    {
+      "n": 1,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:Cyclura_cornuta.JPG"
+    },
+    {
+      "n": 2,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:Kolu_%C3%B6kodukt_Tartu_maanteel_2021._aasta_septembris.jpg"
+    },
+    {
+      "n": 3,
+      "kind": "number"
+    },
+    {
+      "n": 4,
+      "kind": "number"
+    },
+    {
+      "n": 5,
+      "kind": "shelf",
+      "shelfId": "food-1",
+      "landing": "https://commons.wikimedia.org/wiki/File:Vegetable_market_in_Heraklion.jpg"
+    }
+  ]
+}
