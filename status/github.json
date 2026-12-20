@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-20T12:07:16.062Z",
+  "written": "2026-12-20T12:07:53.690Z",
   "audit": {
     "live": {
       "total": 0,
@@ -37,8 +37,8 @@
   },
   "lastDeploy": {
     "ok": true,
-    "at": "2026-12-13T21:15:04.000Z",
-    "title": "The false Sunday alarm stopped, and four small safety fixes from the …"
+    "at": "2026-12-20T12:06:48.000Z",
+    "title": "Mastodon as a source, politics at the lowest priority, and backup sto…"
   },
   "preflight": {
     "ok": true,
