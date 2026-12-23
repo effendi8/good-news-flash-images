@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-22T10:01:51.617Z",
+  "written": "2026-12-23T09:49:54.090Z",
   "audit": {
     "live": {
       "total": 0,
@@ -10,25 +10,34 @@
       "low": 0
     },
     "tools": {
-      "total": 5,
+      "total": 6,
       "critical": 0,
       "high": 1,
       "moderate": 4,
-      "low": 0
+      "low": 1
     },
     "toolsWithUpdate": {
-      "total": 1,
+      "total": 2,
       "critical": 0,
       "high": 0,
       "moderate": 1,
-      "low": 0
+      "low": 1
     },
     "next": {
-      "total": 5,
+      "total": 6,
       "serious": 1
     }
   },
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 74,
+      "title": "Bump hono from 4.13.23 to 4.13.28",
+      "automatic": true,
+      "base": "main",
+      "head": "dependabot/npm_and_yarn/hono-4.13.28",
+      "createdAt": "2026-12-23T07:13:09.000Z"
+    }
+  ],
   "unreleased": {
     "commits": 1,
     "oldestAt": "2026-12-20T12:08:20.000Z",
