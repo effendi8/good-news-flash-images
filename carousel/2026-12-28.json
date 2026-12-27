@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "monday": "2026-12-28",
+  "title": "What actually went right last week",
+  "zoomOut": "𝐙𝐨𝐨𝐦 𝐨𝐮𝐭: In 2001, reading one person's whole genome cost $95 million. Today it costs a few hundred dollars. (US National Human Genome Research Institute)",
+  "quote": {
+    "text": "Never be limited by other people's limited imaginations.",
+    "by": "Mae Jemison"
+  },
+  "slides": [
+    {
+      "n": 1,
+      "category": "culture",
+      "summary": "Helen Zellweger of Hundwil learned to knit the Appenzell Zipfelchappe from her mother, and a teacher's book of 24 patterns named after women is drawing young knitters back.",
+      "headline": "Helen Zellweger of Hundwil learned to knit the Appenzell Zipfelchappe from her mother,…",
+      "proves": "A pattern book gathered from home kitchens can bring young women back to a craft once passed only from mother to daughter.",
+      "outlet": "SRF",
+      "url": "https://www.srf.ch/news/schweiz/appenzeller-kulturgut-zipfelchappen-lismen-wie-frauen-das-handwerk-erhalten",
+      "numbers": [
+        "24"
+      ],
+      "picture": {
+        "subject": "Appenzell Zipfelchappe",
+        "concept": "",
+        "query": "Helen Zellweger of Hundwil learned to knit the"
+      }
+    },
+    {
+      "n": 2,
+      "category": "science",
+      "summary": "NASA's Roman Space Telescope blocked more than 99.9999% of the light from the star Beta Carinae, a first step toward photographing cold, dim planets directly.",
+      "headline": "NASA's Roman telescope blocked 99.9999% of starlight from Beta Carinae",
+      "proves": "Roman is due to begin full science operations by January 1, 2027, looking for Jupiter-size planets around Sun-like stars.",
+      "outlet": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "numbers": [
+        "99.9999%"
+      ],
+      "picture": {
+        "subject": "Roman Space Telescope",
+        "concept": "",
+        "query": "NASA's Roman Space Telescope blocked more than 99"
+      }
+    },
+    {
+      "n": 3,
+      "category": "health",
+      "summary": "The WHO has certified Bhutan malaria-free, six decades after its eradication programme began and after cases that peaked near 40,000 in 1994.",
+      "headline": "WHO certified Bhutan malaria-free after six decades",
+      "proves": "Free treatment on the day of diagnosis and house-to-house screening within 24 to 48 hours helped Bhutan stop transmission.",
+      "outlet": "WHO Philippines",
+      "url": "https://www.who.int/philippines/news/detail-global/16-12-2026-bhutan-certified-malaria-free-by-who",
+      "numbers": [
+        "40,000",
+        "24"
+      ],
+      "picture": {
+        "subject": "Malaria",
+        "concept": "",
+        "query": "The WHO has certified Bhutan malaria-free"
+      }
+    },
+    {
+      "n": 4,
+      "category": "innovation",
+      "summary": "RIKEN researchers led by Takuzo Aida made a plastic from CO₂ in ambient air at room temperature, six times stiffer under pressure than a leading commercial impact-stiffening material.",
+      "headline": "RIKEN researchers made a plastic from CO₂ in ambient air",
+      "proves": "",
+      "outlet": "phys.org",
+      "url": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
+      "numbers": [],
+      "picture": {
+        "subject": "",
+        "concept": "",
+        "query": "RIKEN researchers led by Takuzo Aida made a"
+      }
+    },
+    {
+      "n": 5,
+      "category": "science",
+      "summary": "Researchers led by Dr. Mario Lebrato found that ancient forests off Mozambique, now submerged, shelter 26 to 36 small fish species per site, a diversity comparable to a nearby coral reef.",
+      "headline": "Submerged ancient forests off Mozambique shelter many fish species",
+      "proves": "Rising seas can expose old peat layers that become rare hard habitat for sharks, turtles and juvenile fish on a coast of mostly shifting sand.",
+      "outlet": "Good News Network",
+      "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "numbers": [
+        "26",
+        "36"
+      ],
+      "picture": {
+        "subject": "",
+        "concept": "ocean",
+        "query": "Researchers led by Dr"
+      }
+    }
+  ],
+  "shelfExclude": [],
+  "builtAt": "2026-12-27T18:29:24.799Z",
+  "askedAt": "2026-12-27T18:29:22.716Z"
+}
