@@ -1,0 +1,31 @@
+{
+  "monday": "2026-12-28",
+  "slides": [
+    {
+      "n": 1,
+      "kind": "number"
+    },
+    {
+      "n": 2,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:ROMANNewModelV8RomanStill00049.png"
+    },
+    {
+      "n": 3,
+      "kind": "subject",
+      "shelfId": null,
+      "landing": "https://commons.wikimedia.org/wiki/File:Histopathology_of_malaria_exoerythrocytic_forms_in_liver_07G0024_lores.jpg"
+    },
+    {
+      "n": 4,
+      "kind": "number"
+    },
+    {
+      "n": 5,
+      "kind": "shelf",
+      "shelfId": "ocean-1",
+      "landing": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg"
+    }
+  ]
+}
