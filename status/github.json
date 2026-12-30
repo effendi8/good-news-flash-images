@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-30T08:44:00.692Z",
+  "written": "2026-12-30T08:48:06.511Z",
   "audit": {
     "live": {
       "total": 0,
@@ -28,21 +28,12 @@
       "serious": 0
     }
   },
-  "pullRequests": [
-    {
-      "number": 77,
-      "title": "Opening line, archive run, kindness suggestions and wrong scout picks",
-      "automatic": false,
-      "base": "main",
-      "head": "next",
-      "createdAt": "2026-12-30T08:43:55.000Z"
-    }
-  ],
+  "pullRequests": [],
   "unreleased": {
-    "commits": 2,
-    "oldestAt": "2026-12-30T08:32:03.000Z",
-    "codeCommits": 1,
-    "codeOldestAt": "2026-12-30T08:43:37.000Z"
+    "commits": 0,
+    "oldestAt": null,
+    "codeCommits": 0,
+    "codeOldestAt": null
   },
   "lastDeploy": {
     "ok": true,
@@ -51,6 +42,6 @@
   },
   "preflight": {
     "ok": true,
-    "at": "2026-12-30T08:32:07.000Z"
+    "at": "2026-12-30T08:43:58.000Z"
   }
 }
