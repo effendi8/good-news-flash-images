@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "written": "2026-12-30T08:30:58.063Z",
+  "written": "2026-12-30T08:31:49.688Z",
   "audit": {
     "live": {
       "total": 0,
@@ -37,8 +37,8 @@
   },
   "lastDeploy": {
     "ok": true,
-    "at": "2026-12-20T12:06:48.000Z",
-    "title": "Mastodon as a source, politics at the lowest priority, and backup sto…"
+    "at": "2026-12-30T08:30:43.000Z",
+    "title": "The editor fills three places, newest models, security alerts, no mor…"
   },
   "preflight": {
     "ok": true,
